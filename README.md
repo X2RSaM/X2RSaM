@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!--
 **X2RSaM/X2RSaM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -31,6 +31,9 @@ MSc Artificial Intelligence student at National College of Ireland (Dublin), wit
 
 ### Tech stack
 Python · SQL · JavaScript · C++ · scikit-learn · NLP · LLMs · Flask · Frappe Framework · ERPNext · React · Node.js · MongoDB · Docker · CI/CD · Git · Linux
+
+### Let's collaborate
+I'm always happy to work with others on **NLP** and **LLM** projects, from text classification and detection to retrieval (RAG) and fine-tuning. If you're building something in this space, or just want to swap ideas, feel free to reach out.
 
 ### Connect
 [LinkedIn](https://www.linkedin.com/in/sourav-mahajan-1367762a4/) · souravm4040@outlook.com
